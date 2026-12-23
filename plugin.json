@@ -1,0 +1,15 @@
+{
+  "name": "sakura-no-toki-emerald-gallery",
+  "displayName": "樱之刻·翡翠画廊",
+  "version": "1.0.0",
+  "description": "《樱之刻》本间心铃主题 · 浅色古典秘瓷画廊 × 千年樱终章余韵 × 细笔淡樱流烟",
+  "author": {
+    "name": "Misakuraring",
+    "url": "https://github.com/Misakuraring"
+  },
+  "homepage": "https://github.com/Misakuraring/sakura-no-toki-emerald-gallery",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Misakuraring/sakura-no-toki-emerald-gallery.git"
+  }
+}

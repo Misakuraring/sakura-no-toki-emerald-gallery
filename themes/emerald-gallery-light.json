@@ -1,0 +1,64 @@
+{
+  "id": "emerald-gallery-light",
+  "label": "樱之刻·翡翠画廊",
+  "mode": "light",
+  "seeds": {
+    "background": "#E9F6EF",
+    "foreground": "#1A2B24",
+    "primary": "#A6324A",
+    "primaryForeground": "#FCF9F6",
+    "codeForeground": "#1D5846",
+
+    "sidebar": "#E6F4EC",
+    "card": "#FBFDFCD8",
+    "homeGlow": "#C8A65E1E",
+    "border": "#B2904E2E",
+    "cardBorder": "#B2904E52",
+    "link": "#2E568A",
+    "success": "#1E6B52",
+    "warning": "#946418",
+    "error": "#AF2F48",
+
+    "sidebarStrong": "#D1E4DA",
+    "cardStrong": "#FCFEFD",
+    "borderStrong": "#9B783770",
+    "cardBorderStrong": "#9B78378A"
+  },
+  "syntax": {
+    "comment": "#5D786C",
+    "punctuation": "#516B60",
+    "property": "#235948",
+    "deleted": "#B2324C",
+    "inserted": "#1E6B52",
+    "tag": "#A6324A",
+    "constant": "#2B568A",
+    "number": "#1D6B54",
+    "string": "#946317",
+    "attrName": "#7A4A62",
+    "builtin": "#36538A",
+    "operator": "#566F64",
+    "variable": "#7E3F5B",
+    "attrValue": "#946317",
+    "keyword": "#B0304B",
+    "function": "#2C5A92",
+    "className": "#1A5B68",
+    "regex": "#8D4B28"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-millennium-sakura.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-emerald-gallery.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-sakura-veil.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
